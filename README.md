@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install tox-uv from PyPI
-        uses: install-pinned/tox-uv@819c479a7d24b6c8000392abbe5a370a483a2d50  # 1.38.1
+        uses: install-pinned/tox-uv@9f81cbed544084a387e08616b21d11a14a25ec73  # 1.39.0
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
